@@ -1,5 +1,5 @@
 # EEG-BONN-DATASET-TOOLKIT
-# EEG seizure analysis & synchrony study toolkit 
+# EEG seizure analysis & synchrony study 
 
 A comprehensive, open-source toolkit for exploring, visualizing, and modeling EEG signals using the **Bonn EEG dataset**.  
 It combines classical signal processing, synchrony analysis, and explainable machine learning (GAM, SHAP, occlusion) in one place.
@@ -156,5 +156,5 @@ Free for research, teaching, and non-commercial use.
 
 ### Acknowledgements
 This project is build upon:
-- Bonn EEG time series dataset. The dataset was first published in below article
+- Bonn EEG time series dataset. The dataset was first published in the below article
 Andrzejak RG, Lehnertz K, Rieke C, Mormann F, David P, Elger CE (2001) Indications of nonlinear deterministic and finite dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state, Phys. Rev. E, 64, 061907.
